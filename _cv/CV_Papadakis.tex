@@ -1,0 +1,145 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontspec}
+% Compile with XeLaTeX. No \setmainfont: fontspec defaults to Latin Modern, the standard LaTeX typeface.
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-4pt}\raggedright\large\bfseries}{}{0em}{\addfontfeatures{LetterSpace=4}\MakeUppercase}[\color{black}\titlerule \vspace{-5pt}]
+
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\link}[2]{\href{#1}{\color{blue}#2}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\fontsize{26}{30}\bfseries Harry Papadakis} \\ \vspace{5pt}
+  \textit{PhD Student, MIT Operations Research Center} \\ \vspace{3pt}
+  \small
+  \link{https://harrypapadakis.com}{harrypapadakis.com} $|$
+  \link{https://github.com/harrypapadakis}{github.com/harrypapadakis} $|$
+  \link{https://linkedin.com/in/harry-papadakis}{linkedin.com/in/harry-papadakis} \\
+  \link{mailto:harry21@mit.edu}{harry21@mit.edu} $|$
+  \mbox{+1 857 259 7971}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Massachusetts Institute of Technology}{Sep 2026 -- Present}
+    {PhD, Operations Research Center (MIT ORC)}{Cambridge, MA, USA}
+    \resumeItemListStart
+      \resumeItem{\textbf{Advisor:} Prof. Dimitris Bertsimas}
+      \resumeItem{\textbf{Research:} revenue optimization in shipping; predictive maintenance for ship engines}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {National Technical University of Athens}{2020 -- 2025}
+    {MEng, Electrical \& Computer Engineering (Diploma -- 300 ECTS)}{GPA: 9.77/10.0 --- Class Rank: 5\textsuperscript{th}}
+    \resumeItemListStart
+      \resumeItem{\textbf{Diploma Thesis} (Grade: 10/10): ``Adaptive Multi-Agent LLM Systems for Financial Trading: A Framework for Realistic Simulation and Dynamic Prompt Optimization''}
+      \resumeItem{\textbf{Supervisor:} Prof. Giorgos Stamou}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------AWARDS-----------
+\section{Honors \& Awards}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Onassis Foundation Scholarship for Doctoral Studies}{2026 -- 2029}
+    {Onassis Foundation}{}
+    \resumeItemListStart
+      \resumeItem{Competitive scholarship supporting full-time doctoral studies in Operations Research at MIT.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+\begin{itemize}[leftmargin=0.15in]
+  \item \small{\textbf{ATLAS: Adaptive Trading with LLM Agents Through Dynamic Prompt Optimization and Multi-Agent Coordination.} \\
+  \textit{Charidimos Papadakis}, Angeliki Dimitriou, Giorgos Filandrianos, Maria Lymperaiou, Konstantinos Thomas, Giorgos Stamou. \\
+  Preprint, 2026. \link{https://arxiv.org/abs/2510.15949}{arXiv:2510.15949}.}
+  \vspace{2pt}
+  \item \small{\textbf{StockSim: A Dual-Mode Order-Level Simulator for Evaluating Multi-Agent LLMs in Financial Markets.} \\
+  \textit{Charidimos Papadakis}, Giorgos Filandrianos, Angeliki Dimitriou, Maria Lymperaiou, Konstantinos Thomas, Giorgos Stamou. \\
+  Preprint, 2025. \link{https://arxiv.org/abs/2507.09255}{arXiv:2507.09255}.}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Veltiston AI}{Athens, Greece}
+    {AI Software Engineer}{May 2025 -- Jul 2026}
+    \resumeItemListStart
+      \resumeItem{Contributed to a hospital operating-room scheduling platform: defined KPIs and built data pipelines from clinical systems to support downstream optimization.}
+      \resumeItem{Designed an agentic RAG system for document analysis, deployed as a Microsoft Word add-in, with multi-step retrieval and grounded citation generation.}
+      \resumeItem{Developed agent orchestration for query decomposition, evidence aggregation, and answer synthesis under context-length and latency constraints.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Netcompany--Intrasoft}{Athens, Greece}
+    {Software Engineering Intern}{Jul 2024 -- Sep 2024}
+    \resumeItemListStart
+      \resumeItem{Contributed to backend services for the Austrian Customs Clearance System, a large-scale public-sector software project.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {RiverTech}{Athens, Greece}
+    {AI Engineering Intern}{Jul 2023 -- Sep 2023}
+    \resumeItemListStart
+      \resumeItem{Developed machine learning models on IoT smart-home data for behavioral pattern recognition, supporting energy optimization research.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Optimization:} Gurobi, mixed-integer programming \\
+    \textbf{Programming:} Python (NumPy, pandas, scikit-learn, PyTorch), SQL, C/C++ \\
+    \textbf{Languages:} Greek (Native), English (C2), German (C1)
+  }}
+\end{itemize}
+
+\end{document}

@@ -1,9 +1,10 @@
 cv:
-  name: Charidimos (Harry) Papadakis
-  label: Incoming PhD Student, MIT Operations Research Center (Fall 2026)
-  email: harrypapadakis02@gmail.com
-  phone: "+30 6976139094"
-  location: Athens, Greece
+  name: Harry Papadakis
+  label: PhD Student, MIT Operations Research Center
+  email: harry21@mit.edu
+  phone: "+1 857 259 7971"
+  location: Cambridge, MA, USA
+  website: https://harrypapadakis.com
 
   social_networks:
     - network: GitHub
@@ -18,10 +19,12 @@ cv:
         url: https://orc.mit.edu/
         area: Operations Research (MIT ORC)
         studyType: PhD
-        start_date: 2026
-        end_date: 2031 (expected)
+        start_date: Sep 2026
+        end_date: Present
         highlights:
           - "Advisor: Prof. Dimitris Bertsimas"
+          - "Onassis Foundation Scholar"
+          - "Research: revenue optimization in shipping; predictive maintenance for ship engines"
 
       - institution: National Technical University of Athens
         location: Athens, Greece
@@ -40,11 +43,11 @@ cv:
         position: AI Software Engineer
         location: Athens, Greece
         start_date: May 2025
-        end_date: Present
+        end_date: Jul 2026
         highlights:
+          - "Contributed to a hospital operating-room scheduling platform: defined KPIs and built data pipelines from clinical systems to support downstream optimization."
           - Designed an agentic RAG system for document analysis, deployed as a Microsoft Word add-in; coordinated multi-step retrieval over external document corpora with grounded citation generation.
           - Developed agent orchestration for query decomposition, evidence aggregation, and answer synthesis under context-length and latency constraints.
-          - "Contributed to a hospital operating-room scheduling platform: defined KPIs and built data pipelines from clinical systems to support downstream optimization."
 
       - company: Netcompany–Intrasoft
         position: Software Engineering Intern
@@ -61,6 +64,12 @@ cv:
         end_date: Sep 2023
         highlights:
           - Developed machine learning models on IoT smart-home data for behavioral pattern recognition, supporting energy optimization research.
+
+    Awards:
+      - title: Onassis Foundation Scholarship for Doctoral Studies
+        awarder: Onassis Foundation
+        date: 2026
+        summary: Competitive scholarship supporting full-time doctoral studies in Operations Research at MIT (2026–2029).
 
     Publications:
       - title: "ATLAS: Adaptive Trading with LLM Agents Through Dynamic Prompt Optimization and Multi-Agent Coordination"
@@ -90,16 +99,10 @@ cv:
         summary: A high-fidelity, dual-mode simulation environment for reproducible evaluation of LLM agent strategies and behavior under realistic order flows.
 
     Skills:
+      - name: Optimization
+        keywords: "Gurobi, mixed-integer programming"
       - name: Programming
-        keywords: "Python, C/C++, Java, JavaScript/TypeScript, SQL"
-      - name: LLMs & Agentic AI
-        keywords: "LangChain, LangGraph, Hugging Face Transformers, Prompt Engineering & Optimization, RAG, Vector Databases, Multi-Agent Orchestration, MCP"
-      - name: ML / Deep Learning
-        keywords: "PyTorch, TensorFlow, Scikit-learn, Ray, NumPy, pandas, matplotlib"
-      - name: Backend & Web
-        keywords: "FastAPI, Spring Boot, Node.js, Next.js, React, REST APIs, Celery"
-      - name: Systems & Tooling
-        keywords: "Docker, RabbitMQ, MySQL, AWS S3, Git, Linux/Unix"
+        keywords: "Python (NumPy, pandas, scikit-learn, PyTorch), SQL, C/C++"
 
     Languages:
       - name: Greek

@@ -2,15 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: Incoming PhD Student, <a href='https://orc.mit.edu/'>MIT Operations Research Center</a>
+subtitle: PhD Student, <a href='https://orc.mit.edu/'>MIT Operations Research Center</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Athens, Greece</p>
-    <p>→ Cambridge, MA (Fall 2026)</p>
+    <p>Cambridge, MA</p>
 
 announcements:
   enabled: true
@@ -20,10 +19,15 @@ selected_papers: true
 social: true
 ---
 
-Hi! I'm Harry — an incoming PhD student at the [MIT Operations Research Center](https://orc.mit.edu/), starting Fall 2026 under [Prof. Dimitris Bertsimas](https://dbertsim.mit.edu/). My given name is _Charidimos_, which is what you'll see on my papers; _Harry_ is the day-to-day version.
+Hi! I'm Harry — a PhD student at the [MIT Operations Research Center](https://orc.mit.edu/), advised by [Prof. Dimitris Bertsimas](https://dbertsim.mit.edu/).
 
-I recently completed my MEng in Electrical & Computer Engineering at the [National Technical University of Athens](https://www.ece.ntua.gr/en), where I wrote my diploma thesis with [Prof. Giorgos Stamou](https://www.ece.ntua.gr/en/staff/personalPage/stamou-g) on adaptive multi-agent LLM systems for financial trading. I currently work as an AI engineer building agentic LLM systems for the **legal domain** — enabling contract review, clause-level risk identification, and collaborative AI-assisted editing inside lawyers' native workflows.
+My research focuses on **optimization** and **machine learning**, applied to maritime operations. I currently work on two problems:
 
-My research interests sit at the intersection of **operations research and machine learning**. On the applied side, I'm drawn to combining optimization and ML to tackle high-impact, real-world problems — particularly in **maritime operations**, where scale, uncertainty, and data richness make it a natural meeting point for the two fields. On the theoretical side, I'm interested in the deeper interplay between AI and operations research — and increasingly in whether LLMs are quietly changing what kinds of mathematical and algorithmic discovery are possible. Recent results, like LLMs producing new constructions for long-open Erdős problems, hint at something stronger than automation: models that can propose conjectures, find structures beyond human intuition, and shape which questions are worth asking.
+- **Revenue optimization in shipping** — optimizing the commercial and operational decisions that determine what a ship earns.
+- **Predictive maintenance for ship engines** — detecting early signs of engine faults.
+
+Shipping is a natural home for operations research: decisions are large-scale, high-stakes, and made under uncertainty, and the data now coming off modern fleets make it possible to tie optimization models directly to how vessels actually operate.
+
+Before MIT, I completed my MEng in Electrical & Computer Engineering at the [National Technical University of Athens](https://www.ece.ntua.gr/en), graduating 5th in my class, and worked as an AI engineer building production ML systems.
 
 Feel free to reach out — contact links are in the sidebar.

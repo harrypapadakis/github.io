@@ -9,15 +9,15 @@ last_name: Papadakis
 contact_note: >
   Best way to reach me is via email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Charidimos "Harry" Papadakis — incoming PhD student at the MIT Operations Research Center.
+  Personal website of Harry Papadakis — PhD student at the MIT Operations Research Center, working on optimization and machine learning for maritime operations.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: machine learning, multi-agent systems, operations research, LLM agents, optimization
+keywords: operations research, optimization, machine learning, maritime operations, shipping
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://harrypapadakis.com # update once domain is registered
+url: https://harrypapadakis.com
 baseurl: # leave blank for root-domain hosting
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
