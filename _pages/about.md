@@ -1,22 +1,10 @@
 ---
-layout: about
-title: about
 permalink: /
-subtitle: PhD Student, <a href='https://orc.mit.edu/'>MIT Operations Research Center</a>
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false
-  more_info: >
-    <p>Cambridge, MA</p>
-
-announcements:
-  enabled: true
-  scrollable: true
-  limit: 5
-selected_papers: true
-social: true
+title: "About"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
 ---
 
 Hi! I'm Harry — a PhD student at the [MIT Operations Research Center](https://orc.mit.edu/), advised by [Prof. Dimitris Bertsimas](https://dbertsim.mit.edu/).
@@ -30,4 +18,11 @@ Shipping is a natural home for operations research: decisions are large-scale, h
 
 Before MIT, I completed my MEng in Electrical & Computer Engineering at the [National Technical University of Athens](https://www.ece.ntua.gr/en), graduating 5th in my class, and worked as an AI engineer building production ML systems.
 
-Feel free to reach out — contact links are in the sidebar.
+News
+------
+
+- **Oct 2026** — Awarded an [Onassis Foundation](https://www.onassis.org/) scholarship for my doctoral studies at MIT.
+- **Sep 2026** — Started my PhD at MIT.
+- **Feb 2026** — I'll be joining the [MIT Operations Research Center](https://orc.mit.edu/) this fall, working with [Prof. Dimitris Bertsimas](https://dbertsim.mit.edu/).
+- **Nov 2025** — Completed my MEng at NTUA, ranked 5th in the ECE graduating class.
+- **Oct 2025** — ATLAS preprint now available: [arXiv:2510.15949](https://arxiv.org/abs/2510.15949).
